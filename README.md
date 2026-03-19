@@ -3,6 +3,10 @@
 Ephemeral multi-map, modding-friendly self-hosted Minecraft server
 technology stack.
 
+(Barely started. Replaced by
+<https://github.com/radian-software/flashcraft>, although note that
+project is also unfinished.)
+
 ## Design goal
 
 The purpose of FlashCraft is to host a low-traffic Minecraft server
