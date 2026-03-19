@@ -7,7 +7,7 @@ authors = ["Radian LLC <contact+flashcraft@radian.codes>"]
 [tool.poetry.dependencies]
 python = "^3.10"
 Flask = "^2.2.2"
-gunicorn = "^20.1.0"
+gunicorn = "^22.0.0"
 boto3 = "^1.25.0"
 
 [tool.poetry.dev-dependencies]
